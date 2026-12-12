@@ -1,0 +1,17 @@
+JPF Selection V1R14 — 100 % GITHUB
+
+1. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+   https://github.com/Armand3125/miss-party-2027/settings/pages
+   Vérifier que Issues est activé dans Settings > General.
+2. Créer un fine-grained PAT sur https://github.com/settings/personal-access-tokens/new
+   Resource owner : Armand3125. Only select repositories : miss-party-2027 uniquement.
+   Repository permissions : Issues = Read and write. Metadata (automatique) = Read.
+   AUCUNE permission Contents, Administration ou Actions. Expiration la plus courte possible.
+3. Ouvrir https://armand3125.github.io/miss-party-2027/ après publication.
+   Choisir un prénom/pseudo > La soirée > Connecter GitHub > coller la clé.
+4. Partager le lien privé depuis La soirée. Chaque invité ouvre le lien et choisit son pseudo.
+   Les bulletins sont synchronisés dans des issues distinctes, une par joueur.
+
+IMPORTANT : Le jeton est transmis dans le fragment du lien, pas dans le dépôt. Il reste accessible aux invités et peut permettre de modifier les votes ou d’autres issues de CE dépôt. Ne jamais utiliser une clé générale ou du suivi Air-Sol. Révoquer après la soirée. Les votes, pseudos et commentaires sont publics (le codage base64 n'est pas un chiffrement). Ne pas mettre de données sensibles. Les photos TF1 sont externes. Le classement est rafraîchi toutes les 15 secondes ; les écritures sont regroupées après 3,5 s d’inactivité. Les limites de l’API peuvent retarder les votes : garder la page ouverte jusqu’à « En ligne ». Aucune infrastructure externe pour les votes.
+
+V1R14 : Administration (3125) : choisir Toutes, 12, 5 ou Résultat. Dans Mon classement, les Miss notées sont librement déplaçables uniquement au tour actif ; Trier par notes rétablit l’ordre automatique. Après les 31 notes, le classement personnel s’ouvre et ses trois premières Miss deviennent automatiquement les coups de cœur, quelle que soit leur note. Ils évoluent avec les déplacements et sont figés dès le Top 12. Le classement général comporte des séparateurs rubis après le Top 3, or après le Top 5, argent après le Top 12 et bronze avant les trois dernières. Le favicon est une couronne. Les points gagnés sur ces Miss sont doublés pour les qualifications et les trois premières places du podium, mais pas pour les 3e et 4e dauphines (12 + 10 + 15 = 37 pts de base, jusqu’à 21 pts de bonus, soit 58 maximum). Le code administrateur et les verrouillages sont côté navigateur, pas une sécurité serveur. Tous les joueurs doivent utiliser la V1R14 et synchroniser leurs votes avant chaque révélation.
